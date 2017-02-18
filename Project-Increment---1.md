@@ -68,5 +68,9 @@ Issues:
 
 ![](https://raw.githubusercontent.com/pareshkasare/ASE_Project/master/Documentation/Diagrams/Activity%20Diagram.jpg)
 
+## Wireframes:
 
+Below are the wireframes for Login and Registration Pages.
+
+![](https://raw.githubusercontent.com/pareshkasare/ASE_Project/master/Documentation/Wireframes/Login%20Wireframe.FinalPNG.PNG)
 
