@@ -82,6 +82,23 @@ Below are the wireframes for Login and Registration Pages.
 
 ![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Wireframes/Registerer%20Wireframe.PNG)
 
+## Screenshots of Application:
+
+This is a login page where user is only allowed to register once! [ we have a strong reason for allowing only 1 user!!!]
+
+![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/screenshots/Screenshot_20170217-221145.png)![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/screenshots/Screenshot_20170217-221154.png)
+
+User registers on this screen
+
+![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/screenshots/Screenshot_20170217-221203.png)![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/screenshots/Screenshot_20170217-221244.png)
+
+Whoa! Register option is not shown now on login page!!!
+
+![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/screenshots/Screenshot_20170217-221251.png)
+
+We still have lots to do... so major work will appear on following screen.
+
+![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/screenshots/Screenshot_20170217-222239.png)
 ## References:
 
 https://cloud.google.com/vision/
