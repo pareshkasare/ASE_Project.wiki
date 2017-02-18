@@ -55,6 +55,10 @@ Issues:
 
 ![](https://raw.githubusercontent.com/pareshkasare/ASE_Project/master/Documentation/Diagrams/issues.PNG)
 
+Closed Issues:
+
+![](https://raw.githubusercontent.com/pareshkasare/ASE_Project/master/Documentation/Diagrams/Closed%20issues.PNG)
+
 ## UML Diagrams:
 
 **Architecture Diagram:**
