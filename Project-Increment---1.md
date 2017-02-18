@@ -56,7 +56,11 @@ Issues:
 ![](https://raw.githubusercontent.com/pareshkasare/ASE_Project/master/Documentation/Diagrams/Architecture%20Diagram.PNG)
 
 
+**Class Diagram:**
 
+![](https://raw.githubusercontent.com/pareshkasare/ASE_Project/master/Documentation/Diagrams/Class.jpg)
+
+**Sequence Diagram:**
 
 
 
