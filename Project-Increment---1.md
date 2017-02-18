@@ -39,7 +39,7 @@ https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increament
 
 ## Technologies Used:
 
- Android Studio,HTML,CSS,Angular JS,Java
+ Android Studio,Java
 
 ## Project Increment-1:
 
