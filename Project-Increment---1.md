@@ -53,6 +53,8 @@ Assigned Issues:
 
 Issues:
 
+![](https://raw.githubusercontent.com/pareshkasare/ASE_Project/master/Documentation/Diagrams/issues.PNG)
+
 ## UML Diagrams:
 
 **Architecture Diagram:**
