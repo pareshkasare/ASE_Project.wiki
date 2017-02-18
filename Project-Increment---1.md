@@ -80,7 +80,7 @@ Below are the wireframes for Login and Registration Pages.
 
 ![](https://raw.githubusercontent.com/pareshkasare/ASE_Project/master/Documentation/Wireframes/Login%20Wireframe.FinalPNG.PNG)
 
-![](https://raw.githubusercontent.com/pareshkasare/ASE_Project/master/Documentation/Wireframes/Register%20Wireframe.PNG)
+![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Wireframes/Registerer%20Wireframe.PNG)
 
 ## References:
 
