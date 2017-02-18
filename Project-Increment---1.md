@@ -12,9 +12,25 @@
 **Team Members:**
 
 Paresh Sudin Kasare
+
 Harish Kolla
+
 Ravali Nalla
+
 Sreeya Reddy Daripalli
 
+
+***
+
+## Objective:
+
+We have following objectives for MARS system to be able to function as all-inclusive system to manage medicine schedules.
+* Develop an android application which will be able to alert and record medicine consumption date, time and accordingly manage inventory.
+* Develop an application which will schedule the medicines to be taken.
+* Image-to-text API is used in order to take picture and detect medicine to convert it into text so that it can be used to retrieve information about the medicine. 
+
+## About the project:
+
+   Medicine Alert and Reminder System is the system which provides the complete system for medicine management. It helps users to add their medicines with the recommended time and the app will remind to take medicines on specific time. If a medicine must have a minimum gap of hours, then app will remind of the next dosage of medicine after recommended gap betweentwo dosages.
 
 
