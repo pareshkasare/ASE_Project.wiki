@@ -5,4 +5,13 @@
 
 ***
 
+**Team:** 7
+**Project Title:** **Medicine Alert and Reminder System (MARS)**
+**Team Members:**
+Paresh Sudin Kasare
+Harish Kolla
+Ravali Nalla
+Sreeya Reddy Daripalli
+
+
 
