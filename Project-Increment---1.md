@@ -75,3 +75,12 @@ Below are the wireframes for Login and Registration Pages.
 ![](https://raw.githubusercontent.com/pareshkasare/ASE_Project/master/Documentation/Wireframes/Login%20Wireframe.FinalPNG.PNG)
 
 ![](https://raw.githubusercontent.com/pareshkasare/ASE_Project/master/Documentation/Wireframes/Register%20Wireframe.PNG)
+
+## References:
+
+https://cloud.google.com/vision/
+https://www.programmableweb.com/api/walgreens-pharmacy-prescription-refill
+https://www.healthdata.gov/dataset/dailymed
+https://www.fda.gov/Drugs/ResourcesForYou/SpecialFeatures/ucm485545.htm
+https://www.fda.gov/ForConsumers/ConsumerUpdates/ucm164616.htm
+http://www.pfizer.com/health/senior_health/taking_medicines
