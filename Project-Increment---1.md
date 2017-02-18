@@ -31,6 +31,35 @@ We have following objectives for MARS system to be able to function as all-inclu
 
 ## About the project:
 
-   Medicine Alert and Reminder System is the system which provides the complete system for medicine management. It helps users to add their medicines with the recommended time and the app will remind to take medicines on specific time. If a medicine must have a minimum gap of hours, then app will remind of the next dosage of medicine after recommended gap betweentwo dosages.
+   Medicine Alert and Reminder System is the system which provides the complete system for medicine management. It helps users to add their medicines with the recommended time and the app will remind to take medicines on specific time. If a medicine must have a minimum gap of hours, then app will remind of the next dosage of medicine after recommended gap between two dosages.
+
+For more information click this link below for complete documentation of Increment-1.
+
+https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increament-1.pdf
+
+## Technologies Used:
+
+ Android Studio,HTML,CSS,Angular JS,Java
+
+## Project Increment-1:
+
+Burndown Chat of Increment 1:
+
+Assigned Issues:
+
+Issues:
+
+## UML Diagrams:
+
+**Architecture Diagram:**
+
+![](https://raw.githubusercontent.com/pareshkasare/ASE_Project/master/Documentation/Diagrams/Architecture%20Diagram.PNG)
+
+
+
+
+
+
+
 
 
