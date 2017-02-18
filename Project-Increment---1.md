@@ -64,7 +64,9 @@ Issues:
 
 ![](https://raw.githubusercontent.com/pareshkasare/ASE_Project/master/Documentation/Diagrams/Sequence%20diagram.jpg)
 
+**Activity Diagram:**
 
+![](https://raw.githubusercontent.com/pareshkasare/ASE_Project/master/Documentation/Diagrams/Activity%20Diagram.jpg)
 
 
 
