@@ -49,6 +49,7 @@ Burndown Chat of Increment 1:
 
 Assigned Issues:
 
+![](https://raw.githubusercontent.com/pareshkasare/ASE_Project/master/Documentation/Diagrams/assignedissues.PNG)
 
 Issues:
 
