@@ -86,11 +86,11 @@ Below are the wireframes for Login and Registration Pages.
 
 This is a login page where user is only allowed to register once! [ we have a strong reason for allowing only 1 user!!!]
 
-![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/screenshots/Screenshot_20170217-221145.png)![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/screenshots/Screenshot_20170217-221154.png)
+![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/screenshots/Screenshot_20170217-221145.png)![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/screenshots/Screenshot_20170217-221154.png)![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/screenshots/Screenshot_20170217-224727.png)![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/screenshots/Screenshot_20170217-224740.png)
 
 User registers on this screen
 
-![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/screenshots/Screenshot_20170217-221203.png)![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/screenshots/Screenshot_20170217-221244.png)
+![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/screenshots/Screenshot_20170217-221203.png)![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/screenshots/Screenshot_20170217-221244.png)![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/screenshots/Screenshot_20170217-224858.png)![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/screenshots/Screenshot_20170217-224917.png)![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/screenshots/Screenshot_20170217-224931.png)
 
 Whoa! Register option is not shown now on login page!!!
 
