@@ -45,7 +45,7 @@ https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increament
 
 Burndown Chat of Increment 1:
 
-![](https://raw.githubusercontent.com/pareshkasare/ASE_Project/master/Documentation/Diagrams/burndown.PNG)
+![](https://raw.githubusercontent.com/pareshkasare/ASE_Project/master/Documentation/Diagrams/chart1.PNG)
 
 Assigned Issues:
 
