@@ -12,7 +12,7 @@
 
 **Screenshots:**
 
-After logging in , it navigates to a page which displays a list of added medicines. 
+After logging in , it navigates to a page which displays a list of medicines. 
 
 ![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/screenshots/Screenshot_20170310-220042.png)
 
