@@ -1,3 +1,6 @@
+
+**Wireframes:**
+
 ![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Wireframes/main.PNG)
 
 ![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Wireframes/add.PNG)
@@ -6,7 +9,14 @@
 
 ![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Wireframes/thumbnail_not2.jpg)
 
+
+**Screenshots:**
+
+After logging in , it navigates to a page which displays a list of added medicines. 
+
 ![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/screenshots/Screenshot_20170310-220042.png)
+
+On clicking a medicine it navigates to an other page on  which user can edit the information.
 
 ![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/screenshots/Screenshot_20170310-215546.png)
 
