@@ -27,3 +27,15 @@ On clicking a medicine it navigates to an other page on  which user can edit the
 In this way the user will be notified.
 
 ![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/screenshots/notification.PNG)
+
+Issues:
+
+![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Diagrams/issues1.PNG)
+
+Closed Issues:
+
+![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Diagrams/closed%20issues%20(1).PNG)
+
+Burndown Chart:
+
+![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Diagrams/burndown1.PNG)
