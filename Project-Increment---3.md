@@ -22,3 +22,7 @@ Sreeya Reddy Daripalli - 18
 Ravali Nalla - 59
 
 ***
+
+## Objective:
+
+The main aim of this phase is to provide an overview of the project and the tasks that are completed till third increment. 
