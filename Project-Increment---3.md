@@ -57,7 +57,6 @@ Medicine Alert and Reminder System is the system which provides the complete sys
 
 ![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170410-162239.png)
 
-![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170410-162319.png)
 
 ![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170410-225645.png)
 
