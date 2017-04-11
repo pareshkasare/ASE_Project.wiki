@@ -87,6 +87,8 @@ By clicking on the plus button below the user will be redirected to the Add Acti
 
 ![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170410-225711.png)
 
+![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170412-234820.png)
+
 
 ![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/3.PNG)
 
