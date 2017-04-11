@@ -65,13 +65,19 @@ Now the user will fill all the details which are required to get registered into
 
 ### Login Activity:
 
-After the user/admin is registered into the application,he will be redirected to the login page as shown below.
+After the user/admin is registered into the application,he will be redirected to the login page.Now,the user will enter his own credentials inorder to login to the application.
 
 ![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170410-162207.png)
 
-Now,the user will enter his own credentials inorder to login to the application.
+### Main Activity:
+
+Once the user has logged in,the login page is redirected to the main activity page.
 
 ![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170410-210255.png)
+
+### Add Activity:
+
+By clicking on the plus button below the user will be redirected to the Add Activity where the users medicine information is filled in.The user now will enter the Medicine name,dosage amount and also the time and days on which the medicine should be taken as shown below.Autocomplete is used for the medicine name as shown in the below screenshots.Now,this information is stored in new user_file which gets created as the user fills in new medicine information into Add Activity.
 
 ![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170410-162239.png)
 
