@@ -43,15 +43,33 @@ Medicine Alert and Reminder System is the system which provides the complete sys
 
 ## Screenshots of Application:
 
+### Contact Accessing Screen in Android:
+
+Once the application is run in the AndroidStudio,the page which opens is the access page which asks for permission whether to use the contacts in the mobile or not as shown below.
+
 ![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170410-162115.png)
+
+Once the permission is given to access the contacts application is redirected to the below page.
 
 ![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170410-161819.png)
 
+### Register Activity:
+
+If the user/admin isn't registered with the applicatiion then he will be redirected to the below page.
+
 ![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170410-161828.png)
+
+Now the user will fill all the details which are required to get registered into the application as shown below else the application gives an error message.
 
 ![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170410-225614.png)
 
+### Login Activity:
+
+After the user/admin is registered into the application,he will be redirected to the login page as shown below.
+
 ![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170410-162207.png)
+
+Now,the user will enter his own credentials inorder to login to the application.
 
 ![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170410-210255.png)
 
