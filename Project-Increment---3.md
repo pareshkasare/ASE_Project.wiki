@@ -87,15 +87,19 @@ By clicking on the plus button below the user will be redirected to the Add Acti
 
 ![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170410-225711.png)
 
+This user_file gets saved with the name of the medicine and appears as an icon in the Main Activity as shown below.On_click of these medicine icons will redirect to the Update Activity.
+
 ![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170412-234820.png)
 
+### Notification Activity:
 
-![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/3.PNG)
-
+This activity will retrieve the medicine information from the Main Activity and will create a notification according to the time mentioned in the user_file of a particular medicine as shown below.By tapping the notification the user will be confirming that the medicine is taken.
 
 ![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170412-230408.png)
 
 ![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170412-231513.png)
+
+When the medicines are becoming shortage the Refill Notification is created as shown below.
 
 ![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170412-230427.png)
 
