@@ -49,7 +49,7 @@ Medicine Alert and Reminder System is the system which provides the complete sys
 
 ![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170410-161828.png)
 
-![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170410-162156.png)
+![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170410-225614.png)
 
 ![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170410-162207.png)
 
@@ -59,12 +59,23 @@ Medicine Alert and Reminder System is the system which provides the complete sys
 
 ![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170410-162319.png)
 
+![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170410-225645.png)
+
+![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170410-225636.png)
+
+![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170410-225639.png)
+
+![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170410-225711.png)
+
+
 ![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/3.PNG)
 
-![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/update.PNG)
 
+![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170412-230408.png)
 
-![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170410-210914.png)
+![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170412-231513.png)
+
+![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170412-230427.png)
 
 ## Document Link:
 
