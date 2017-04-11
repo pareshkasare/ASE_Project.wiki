@@ -33,19 +33,38 @@ Medicine Alert and Reminder System is the system which provides the complete sys
 
 ## Updated Wireframes:
 
-AddActivity:
+### AddActivity:
 
 ![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/wireframes/add.png)
 
-UpdateActivity:
+### UpdateActivity:
 
 ![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/wireframes/update.PNG)
 
 ## Screenshots of Application:
 
+![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170410-162115.png)
+
+![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170410-161819.png)
+
+![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170410-161828.png)
+
+![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170410-162156.png)
+
+![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170410-162207.png)
+
+![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170410-210255.png)
+
+![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170410-162239.png)
+
+![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170410-162319.png)
+
+![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/3.PNG)
+
+![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/update.PNG)
 
 
-
+![](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Screenshot_20170410-210914.png)
 
 ## Document Link:
 
