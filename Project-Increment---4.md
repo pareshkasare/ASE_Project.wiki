@@ -37,3 +37,8 @@ https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increament
 ### Contact Accessing Screen in Android:
 
 Once the application is run in the AndroidStudio,the page which opens is the access page which asks for permission whether to use the contacts in the mobile or not as shown below.
+
+
+Once the permission is given to access the contacts application is redirected to the below page.
+
+
