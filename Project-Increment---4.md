@@ -135,6 +135,20 @@ This activity will retrieve the medicine information from the Main Activity and 
 
 ###Smart Watch Notification:
 
+![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/smartwatch/9.PNG)
+
+![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/smartwatch/5.PNG)
+
+![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/smartwatch/4.PNG)
+
+![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/smartwatch/6.PNG)
+
+![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/smartwatch/3.PNG)
+
+****GIF FILE:****
+
+![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/smartwatch/20170428_214833.gif)
+
 
 ###Exiting Application:
 
