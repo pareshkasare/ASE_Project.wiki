@@ -65,7 +65,7 @@ https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increament
 
 ![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/Screenshot_20170428-204834.png)
 
-### Register Activity:
+**Register Activity:**
 
 If the user clicks on Register button then he will be redirected to the below page.
 
@@ -75,13 +75,13 @@ Now the user will fill all the details which are required to get registered into
 
 ![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/Screenshot_20170428-205009.png)
 
-### Login Activity:
+**Login Activity:**
 
 After the user/admin is registered into the application,he will be redirected to the login page.Now,the user will enter his own credentials inorder to login to the application.
 
 ![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/Screenshot_20170428-210106.png)
 
-### Main Activity:
+**Main Activity:**
 
 Once the user has logged in,the login page is redirected to the main activity page.On clicking "+" the user can add the medicine and the list is being displayed in this page.
 
@@ -92,7 +92,7 @@ The below Image shows the list of medicines which were added by using add activi
 ![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/Screenshot_20170428-205518.png)
 
 
-### Add Activity:
+**Add Activity:**
 
 By clicking on the plus button below the user will be redirected to the Add Activity where the users medicine information is filled in.The user now will enter the Medicine name,dosage amount and also the time and days on which the medicine should be taken as shown below.Autocomplete is used for the medicine name as shown in the below screenshots.Now,this information is stored in new user_file which gets created as the user fills in new medicine information into Add Activity.
 
@@ -108,7 +108,7 @@ This user_file gets saved with the name of the medicine and appears as an icon i
 
 ![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/Screenshot_20170428-205518.png)
 
-### Update Activity:
+**Update Activity:**
 
 If the user wants to update the details he can click on the Medicine name. When he clicks it redirects to the update page where user can update the dosage,time and days on which medicine should be taken.If the user wants to delete the medicine from his list,he can click on delete button.
 
@@ -127,13 +127,13 @@ If the user wants to update the details he can click on the Medicine name. When 
 ![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/Screenshot_20170428-205624.png)
 
 
-### Notification Activity:
+**Notification Activity:**
 
 This activity will retrieve the medicine information from the Main Activity and will create a notification according to the time mentioned in the user_file of a particular medicine as shown below.By tapping the notification the user will be confirming that the medicine is taken.
 
 ![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/Screenshot_20170428-205630.png)
 
-###Smart Watch Notification:
+**Smart Watch Notification:**
 
 ![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/smartwatch/9.PNG)
 
