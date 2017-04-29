@@ -150,7 +150,7 @@ This activity will retrieve the medicine information from the Main Activity and 
 ![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/smartwatch/20170428_214833.gif)
 
 
-###Exiting Application:
+### Exiting Application:
 
 ![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/Screenshot_20170428-205644.png)
 
