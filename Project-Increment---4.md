@@ -87,7 +87,7 @@ Once the user has logged in,the login page is redirected to the main activity pa
 
 ![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/Screenshot_20170428-205047.png)
 
-The below Image shows the list of medicines which were added.
+The below Image shows the list of medicines which were added by using add activity.
 
 ![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/Screenshot_20170428-205518.png)
 
@@ -102,27 +102,43 @@ By clicking on the plus button below the user will be redirected to the Add Acti
 
 ![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/Screenshot_20170428-213415.png)
 
-![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/Screenshot_20170428-205318.png)
-
-
-
- 
+![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/Screenshot_20170428-213500.png)
 
 This user_file gets saved with the name of the medicine and appears as an icon in the Main Activity as shown below.On_click of these medicine icons will redirect to the Update Activity.
+
+![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/Screenshot_20170428-205518.png)
 
 ### Update Activity:
 
 If the user wants to update the details he can click on the Medicine name. When he clicks it redirects to the update page where user can update the dosage,time and days on which medicine should be taken.If the user wants to delete the medicine from his list,he can click on delete button.
 
+![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/Screenshot_20170428-205547.png)
 
+![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/Screenshot_20170428-205605.png)
+
+![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/Screenshot_20170428-205609.png)
+
+**Deleting the Medicine:**
+
+![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/Screenshot_20170428-205617.png)
+
+![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/Screenshot_20170428-205621.png)
+
+![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/Screenshot_20170428-205624.png)
 
 
 ### Notification Activity:
 
 This activity will retrieve the medicine information from the Main Activity and will create a notification according to the time mentioned in the user_file of a particular medicine as shown below.By tapping the notification the user will be confirming that the medicine is taken.
 
+![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/Screenshot_20170428-205630.png)
+
 ###Smart Watch Notification:
 
+
+###Exiting Application:
+
+![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/Screenshot_20170428-205644.png)
 
 
 ## Document Link:
