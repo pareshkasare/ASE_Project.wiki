@@ -57,25 +57,25 @@ https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increament
 
 ### Screenshots of Application:
 
-### Contact Accessing Screen in Android:
+**Application with Sign-In and Register:**
 
-Once the application is run in the AndroidStudio,the page which opens is the access page which asks for permission whether to use the contacts in the mobile or not as shown below.
-
-
-Once the permission is given to access the contacts application is redirected to the below page.
-
+![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/Screenshot_20170428-204834.png)
 
 ### Register Activity:
 
-If the user/admin isn't registered with the applicatiion then he will be redirected to the below page.
+If the user clicks on Register button then he will be redirected to the below page.
 
+![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/Screenshot_20170428-204954.png)
 
-Now the user will fill all the details which are required to get registered into the application as shown below else the application gives an error message.
+Now the user will fill all the details which are required to get registered into the application as shown below.
 
+![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/Screenshot_20170428-205009.png)
 
 ### Login Activity:
 
 After the user/admin is registered into the application,he will be redirected to the login page.Now,the user will enter his own credentials inorder to login to the application.
+
+![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/Screenshot_20170428-210106.png)
 
 ### Main Activity:
 
