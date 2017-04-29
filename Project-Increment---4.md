@@ -42,3 +42,7 @@ Once the application is run in the AndroidStudio,the page which opens is the acc
 Once the permission is given to access the contacts application is redirected to the below page.
 
 
+### Register Activity:
+
+If the user/admin isn't registered with the applicatiion then he will be redirected to the below page.
+
