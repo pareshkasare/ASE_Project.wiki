@@ -32,7 +32,30 @@ For more detailed information go through the Increment-I Documentation:
 
 https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increament-1%20Report.pdf
 
-## Screenshots of Application:
+### Wire frames:
+
+**Login Page Wireframe:**
+
+![1](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/wireframes/Main%20Page.png)
+
+**Register Page Wireframe:**
+
+![1](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/wireframes/Register%20Wireframe.png)
+
+**Add Activity Wireframe:**
+
+![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/wireframes/Document%201.png)
+
+**Main Page Wireframe:**
+
+![1](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/wireframes/Main%20Activity.png)
+
+**Update Activity Wireframe:**
+
+![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/wireframes/Update%20Wireframe.png)
+
+
+### Screenshots of Application:
 
 ### Contact Accessing Screen in Android:
 
