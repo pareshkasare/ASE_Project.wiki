@@ -46,3 +46,40 @@ Once the permission is given to access the contacts application is redirected to
 
 If the user/admin isn't registered with the applicatiion then he will be redirected to the below page.
 
+
+Now the user will fill all the details which are required to get registered into the application as shown below else the application gives an error message.
+
+
+### Login Activity:
+
+After the user/admin is registered into the application,he will be redirected to the login page.Now,the user will enter his own credentials inorder to login to the application.
+
+### Main Activity:
+
+Once the user has logged in,the login page is redirected to the main activity page.
+
+### Add Activity:
+
+By clicking on the plus button below the user will be redirected to the Add Activity where the users medicine information is filled in.The user now will enter the Medicine name,dosage amount and also the time and days on which the medicine should be taken as shown below.Autocomplete is used for the medicine name as shown in the below screenshots.Now,this information is stored in new user_file which gets created as the user fills in new medicine information into Add Activity.
+
+This user_file gets saved with the name of the medicine and appears as an icon in the Main Activity as shown below.On_click of these medicine icons will redirect to the Update Activity.
+
+### Update Activity:
+
+If the user wants to update the details he can click on the Medicine name. When he clicks it redirects to the update page where user can update the dosage,time and days on which medicine should be taken.If the user wants to delete the medicine from his list,he can click on delete button.
+
+
+
+
+### Notification Activity:
+
+This activity will retrieve the medicine information from the Main Activity and will create a notification according to the time mentioned in the user_file of a particular medicine as shown below.By tapping the notification the user will be confirming that the medicine is taken.
+
+###Smart Watch Notification:
+
+
+
+## Document Link:
+
+For more information click this link below for complete documentation of Increment-4:
+
