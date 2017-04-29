@@ -57,6 +57,10 @@ https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increament
 
 ### Screenshots of Application:
 
+**MARS APP IN ANDROID MOBILE:**
+
+![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/Screenshot_20170428-204415.png)
+
 **Application with Sign-In and Register:**
 
 ![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/Screenshot_20170428-204834.png)
@@ -79,11 +83,30 @@ After the user/admin is registered into the application,he will be redirected to
 
 ### Main Activity:
 
-Once the user has logged in,the login page is redirected to the main activity page.
+Once the user has logged in,the login page is redirected to the main activity page.On clicking "+" the user can add the medicine and the list is being displayed in this page.
+
+![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/Screenshot_20170428-205047.png)
+
+The below Image shows the list of medicines which were added.
+
+![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/Screenshot_20170428-205518.png)
+
 
 ### Add Activity:
 
 By clicking on the plus button below the user will be redirected to the Add Activity where the users medicine information is filled in.The user now will enter the Medicine name,dosage amount and also the time and days on which the medicine should be taken as shown below.Autocomplete is used for the medicine name as shown in the below screenshots.Now,this information is stored in new user_file which gets created as the user fills in new medicine information into Add Activity.
+
+![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/Screenshot_20170428-205056.png)
+
+**Auto Complete API in add activity while giving the medicine name:**
+
+![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/Screenshot_20170428-213415.png)
+
+![a](https://github.com/pareshkasare/ASE_Project/blob/master/Documentation/Increment-4/final%20documentation/Screenshot_20170428-205318.png)
+
+
+
+ 
 
 This user_file gets saved with the name of the medicine and appears as an icon in the Main Activity as shown below.On_click of these medicine icons will redirect to the Update Activity.
 
